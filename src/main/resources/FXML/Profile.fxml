@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ProfileController">
+   <children>
+      <VBox alignment="CENTER" layoutX="106.0" layoutY="70.0" prefHeight="177.0" prefWidth="387.0" spacing="15.0">
+         <children>
+            <TextField fx:id="newUsername" alignment="CENTER" promptText="username">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </TextField>
+            <TextField fx:id="newPassword" alignment="CENTER" promptText="password">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </TextField>
+            <Button mnemonicParsing="false" onMouseClicked="#changeUsernameAndPassword" text="save" textFill="#eb8c31">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+      <HBox alignment="CENTER" layoutX="106.0" layoutY="248.0" nodeOrientation="LEFT_TO_RIGHT" prefHeight="55.0" prefWidth="387.0" spacing="100.0">
+         <children>
+          <Button mnemonicParsing="false" onMouseClicked="#avatarMenu" prefHeight="37.0" prefWidth="125.0" text="Avatar menu" textFill="#468c6a">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Button>
+            <Button alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onMouseClicked="#returnFromProfileToMainMenu" prefHeight="38.0" prefWidth="103.0" text="Return" textFill="#468c6a">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Button>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" layoutX="106.0" layoutY="303.0" prefHeight="55.0" prefWidth="387.0" spacing="97.0">
+         <children>
+          <Button mnemonicParsing="false" onMouseClicked="#deleteAccount" prefHeight="38.0" prefWidth="132.0" text="Delete account" textFill="#d92b2b">
+               <font>
+                  <Font size="16.0" />
+               </font></Button>
+            <Button alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onMouseClicked="#logOut" prefHeight="38.0" prefWidth="103.0" text="Log out" textFill="#d92b2b">
+               <font>
+                  <Font size="16.0" />
+               </font></Button>
+         </children>
+      </HBox>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="198.0" layoutY="28.0" prefHeight="35.0" prefWidth="204.0" text="Profile Menu" textFill="#37afd4">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

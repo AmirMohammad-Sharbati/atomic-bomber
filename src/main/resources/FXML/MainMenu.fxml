@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.MainMenu">
+   <children>
+      <VBox alignment="CENTER" layoutX="43.0" layoutY="59.0" prefHeight="336.0" prefWidth="215.0" spacing="15.0">
+         <children>
+            <Button contentDisplay="CENTER" mnemonicParsing="false" onMouseClicked="#profileController" text="Profile menu" textFill="#27a429">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onMouseClicked="#avatarController" prefHeight="40.0" prefWidth="126.0" text="Avatar Menu" textFill="#27a429">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+            <Button mnemonicParsing="false" onMouseClicked="#scoreboardController" prefHeight="40.0" prefWidth="124.0" text="Scoreboard" textFill="#27a429">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+            <Button mnemonicParsing="false" onMouseClicked="#settingsController" prefHeight="40.0" prefWidth="121.0" text="Settings" textFill="#27a429">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+            <Button mnemonicParsing="false" onMouseClicked="#gameController" prefHeight="38.0" prefWidth="149.0" text="Start new game" textFill="#27a429">
+               <font>
+                  <Font size="18.0" />
+               </font></Button>
+            <Button mnemonicParsing="false" onMouseClicked="#savedGameController" text="Continue game" textFill="#27a429">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="65.0" layoutY="22.0" prefHeight="46.0" prefWidth="172.0" text="Main Menu" textFill="#37afd4">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <Button alignment="CENTER" layoutX="272.0" layoutY="315.0" mnemonicParsing="false" onMouseClicked="#returnToLogin" prefHeight="38.0" prefWidth="112.0" text="Return" textFill="#f70b0b">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button alignment="CENTER" layoutX="424.0" layoutY="315.0" mnemonicParsing="false" onMouseClicked="#exit" prefHeight="38.0" prefWidth="112.0" text="Exit" textFill="#f70b0b">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Label layoutX="364.0" layoutY="45.0" text="Username">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="username" alignment="CENTER" contentDisplay="CENTER" layoutX="214.0" layoutY="82.0" prefHeight="35.0" prefWidth="379.0" text="label" textFill="#a922ac">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="avatarImage" fitHeight="160.0" fitWidth="172.0" layoutX="318.0" layoutY="131.0" />
+   </children>
+</AnchorPane>

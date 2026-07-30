@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.SettingController">
+   <children>
+      <Button fx:id="muteButton" alignment="CENTER" contentDisplay="CENTER" layoutX="122.0" layoutY="273.0" mnemonicParsing="false" onAction="#mute" prefHeight="43.0" prefWidth="115.0" text="" textFill="#248144">
+         <font>
+            <Font size="20.0" />
+         </font></Button>
+      <Button fx:id="gameColor" layoutX="366.0" layoutY="273.0" mnemonicParsing="false" onAction="#blackAndWhite" text="" textFill="#248144">
+         <font>
+            <Font size="20.0" />
+         </font></Button>
+      <Button layoutX="257.0" layoutY="324.0" mnemonicParsing="false" onMouseClicked="#returnToMainMenu" text="Return" textFill="#e41919">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+      <Label layoutX="254.0" layoutY="50.0" text="Settings" textFill="#37afd4">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Label>
+      <VBox alignment="CENTER" layoutX="61.0" layoutY="100.0" prefHeight="117.0" prefWidth="238.0" spacing="10.0">
+         <children>
+            <Label text="Select Movement Keys : " textFill="#191094">
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Label>
+            <RadioButton fx:id="wasdKeys" mnemonicParsing="false" onAction="#movementKeys" prefHeight="27.0" prefWidth="123.0" text="W/A/S/D" textFill="#9e0582">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </RadioButton>
+            <RadioButton fx:id="arrowKeys" mnemonicParsing="false" onAction="#movementKeys" text="Arrow Keys" textFill="#9e0582">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </RadioButton>
+         </children>
+      </VBox>
+      <VBox alignment="CENTER" layoutX="353.0" layoutY="88.0" prefHeight="178.0" prefWidth="181.0" spacing="10.0">
+         <children>
+            <Label contentDisplay="CENTER" lineSpacing="10.0" text="Select hardship : " textFill="#191094">
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Label>
+            <RadioButton fx:id="easy" mnemonicParsing="false" onAction="#setHardshipLevel" text="Easy" textFill="#9e0582">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </RadioButton>
+            <RadioButton fx:id="normal" mnemonicParsing="false" onAction="#setHardshipLevel" text="Normal" textFill="#9e0582">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </RadioButton>
+            <RadioButton fx:id="hard" mnemonicParsing="false" onAction="#setHardshipLevel" text="Hard" textFill="#9e0582">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </RadioButton>
+         </children></VBox>
+   </children>
+</AnchorPane>

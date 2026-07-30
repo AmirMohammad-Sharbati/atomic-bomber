@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ScoreboardController">
+    <children>
+        <VBox alignment="CENTER" layoutX="36.0" layoutY="37.0" prefHeight="510.0" prefWidth="626.0">
+            <children>
+                <TableView fx:id="scoreTable" prefHeight="370.0" prefWidth="631.0">
+                    <columns>
+                        <TableColumn fx:id="rankColumns" prefWidth="79.0" text="Rank" />
+                        <TableColumn fx:id="usernameColumn" prefWidth="202.0" text="Username" />
+                        <TableColumn fx:id="killColumn" prefWidth="47.0" text="Kills" />
+                        <TableColumn fx:id="accuracyColumn" prefWidth="81.0" text="Accuracy" />
+                        <TableColumn fx:id="withHardshipRankColumn" prefWidth="124.4" text="Kills * Hardship" />
+                        <TableColumn fx:id="lastWaveColumn" prefWidth="91.6" text="Last Wave" />
+                    </columns>
+                </TableView>
+                <HBox alignment="CENTER" prefHeight="79.0" prefWidth="586.0" spacing="10.0">
+                    <children>
+                        <Button onAction="#sortByHardship" text="Sort by Hardship" textFill="#044886">
+                            <font>
+                                <Font size="16.0" />
+                            </font>
+                        </Button>
+                        <Button onAction="#sortByKills" text="Sort by Kills" textFill="#044886">
+                            <font>
+                                <Font size="16.0" />
+                            </font>
+                        </Button>
+                        <Button onAction="#sortByAccuracy" text="Sort by Accuracy" textFill="#044886">
+                            <font>
+                                <Font size="16.0" />
+                            </font>
+                        </Button>
+                    </children>
+                </HBox>
+                <Button onAction="#returnToMainMenu" text="Return" textFill="#df2b2b">
+                    <font>
+                        <Font size="18.0" />
+                    </font>
+                </Button>
+            </children>
+        </VBox>
+        <Label layoutX="299.0" layoutY="14.0" text="Scoreboard" textFill="#0c960a">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Label>
+    </children>
+</AnchorPane>

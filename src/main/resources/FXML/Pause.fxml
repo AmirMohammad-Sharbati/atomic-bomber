@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.PauseMenu">
+   <children>
+      <VBox alignment="CENTER" layoutX="200.0" layoutY="15.0" prefHeight="370.0" prefWidth="200.0" spacing="15.0">
+         <children>
+            <Button alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onMouseClicked="#saveAndExit" prefHeight="40.0" prefWidth="128.0" text="Save&amp;Exit" textFill="#7d139e">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onMouseClicked="#exitWithoutSaving" text="Exit without saving" textFill="#7d139e">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button fx:id="muteButton" mnemonicParsing="false" onMouseClicked="#mute" prefHeight="40.0" prefWidth="116.0" text="Mute" textFill="#7d139e">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onMouseClicked="#showGuide" text="Show guide" textFill="#7d139e">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onMouseClicked="#changeMusic" prefHeight="40.0" prefWidth="168.0" text="Change music" textFill="#7d139e">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+            <Button mnemonicParsing="false" onMouseClicked="#returnToGame" text="Return" textFill="#7d139e">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

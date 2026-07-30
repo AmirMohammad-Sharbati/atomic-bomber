@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.LoginAndRegisterController">
+   <children>
+      <VBox alignment="CENTER" layoutX="121.0" layoutY="26.0" prefHeight="229.0" prefWidth="358.0" spacing="10.0">
+         <children>
+            <Label fx:id="welcomeText" text="Welcome" textFill="#f73636">
+               <font>
+                  <Font name="Arial Rounded MT Bold" size="18.0" />
+               </font></Label>
+            <TextField fx:id="username" alignment="CENTER" prefHeight="35.0" prefWidth="358.0" promptText="Username" />
+            <PasswordField fx:id="password" alignment="CENTER" prefHeight="35.0" prefWidth="358.0" promptText="Password" />
+            <Button mnemonicParsing="false" onMouseClicked="#login" text="Login" textFill="#3243ba">
+               <font>
+                  <Font size="20.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+      <Button alignment="CENTER" contentDisplay="CENTER" layoutX="346.0" layoutY="283.0" mnemonicParsing="false" onMouseClicked="#guestLogin" text="Guest login" textFill="#691b87">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="343.0" layoutY="245.0" text="Login as a guest">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="121.0" layoutY="245.0" text="Have you already registered?">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Button alignment="CENTER" contentDisplay="CENTER" layoutX="171.0" layoutY="284.0" mnemonicParsing="false" onMouseClicked="#register" text="Register" textFill="#691b87">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="271.0" layoutY="333.0" mnemonicParsing="false" onMouseClicked="#exit" text="Exit" textFill="#d90000">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
