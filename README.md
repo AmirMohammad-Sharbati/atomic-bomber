@@ -11,6 +11,13 @@ The project was implemented in **Java** using **JavaFX** and follows the **Model
 
 ---
 
+## 📸 Preview
+
+<img src="game_screenshots/gameplay1.png" width="48%">
+<img src="game_screenshots/main_menu.png" width="48%">
+
+---
+
 ## ✨ Features
 
 ### User Management
@@ -33,7 +40,6 @@ The project was implemented in **Java** using **JavaFX** and follows the **Model
 * Game settings
 * Exit
 
-<img src="game_screenshots/main_menu.png" width="40%"> 
 <img src="game_screenshots/avatar.png" width="40%">  
 <img src="game_screenshots/settings.png" width="40%">  
 
@@ -58,7 +64,6 @@ The project was implemented in **Java** using **JavaFX** and follows the **Model
 * Multiple background musics
 * Cheat codes for testing
 
-<img src="game_screenshots/gameplay1.png" width="40%">
 <img src="game_screenshots/gameplay2.png" width="40%">
 <img src="game_screenshots/gameplay3.png" width="40%">
 
@@ -126,7 +131,7 @@ The project follows the **Model–View–Controller (MVC)** architectural patter
 
 ---
 
-## MVC Architecture
+## 🏛️ MVC Architecture
 
 The project follows the **Model–View–Controller (MVC)** design pattern.
 
@@ -182,16 +187,6 @@ Controllers handle:
 
 ---
 
-## 🛠️ Technologies
-
-* Java
-* JavaFX
-* Maven
-* Gson
-* FXML
-
----
-
 ## 🚀 Build & Run
 
 Requirements:
@@ -202,13 +197,13 @@ Requirements:
 Clone the repository:
 
 ```bash
-git clone https://github.com/<your-username>/atomic-bomber.git
+git clone https://github.com/AmirMohammad-Sharbati/atomic-bomber.git
 ```
 
 Build the project:
 
 ```bash
-mvn clean package
+mvn clean install
 ```
 
 Then run it easily:
@@ -228,25 +223,8 @@ This project provided hands-on experience with:
 * JavaFX
 * Event-driven programming
 * Animation systems
-* Game loop design
-* Resource management
 * JSON serialization
 * File persistence
-* Software architecture
-
----
-
-## 🔮 Future Improvements
-
-Potential future enhancements include:
-
-* Additional levels
-* Smarter enemy AI
-* Particle effects
-* Improved collision detection
-* Better game balancing
-* Save-game improvements
-* Unit tests
 
 ---
 
