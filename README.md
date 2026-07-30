@@ -1,20 +1,17 @@
-# Atomic Bomber
+# ✈️ Atomic Bomber
+
+[![Java](https://img.shields.io/badge/Java-orange?logo=openjdk)](https://openjdk.org/)  [![JavaFX](https://img.shields.io/badge/JavaFX-blue)](https://openjfx.io/)  [![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven)](https://maven.apache.org/)
+[![MVC](https://img.shields.io/badge/Architecture-MVC-success)]() [![License](https://img.shields.io/badge/License-MIT-purple)](LICENSE)
 
 A 2D arcade game inspired by the classic **Atomic Bomber**, developed as the second programming assignment for the **Advanced Programming (AP)** course at **Sharif University of Technology (SUT)**.
 
 The project was implemented in **Java** using **JavaFX** and follows the **Model–View–Controller (MVC)** architectural pattern. It includes a complete game with multiple menus, user management, animations, audio effects, configurable settings, persistent data storage, and multiple gameplay mechanics.
 
-> **Note:** This repository is an archived university project originally developed in 2024 and is published for educational and portfolio purposes.
+> **Note:** This repository is an archived university project originally developed in 2024 and is published for educational purposes.
 
 ---
 
-## Preview
-
-> Screenshots/GIFs will be added here.
-
----
-
-## Features
+## ✨ Features
 
 ### User Management
 
@@ -23,24 +20,29 @@ The project was implemented in **Java** using **JavaFX** and follows the **Model
 * Profile management
 * Username and password modification
 * Account deletion
-* Avatar selection
 * Persistent user data
+
+<img src="game_screenshots/registration_login.png" width="40%">
 
 ### Main Menu
 
 * Start a new game
-* Continue previous game
 * Profile menu
+* Avatar selection
 * Scoreboard
 * Game settings
 * Exit
 
-### Gameplay
+<img src="game_screenshots/main_menu.png" width="40%"> 
+<img src="game_screenshots/avatar.png" width="40%">  
+<img src="game_screenshots/settings.png" width="40%">  
+
+
+### 🎮 Gameplay
 
 * Plane movement using keyboard controls
 * Customizable key bindings
 * Multiple enemy types:
-
     * Tanks
     * Trucks
     * Buildings
@@ -49,14 +51,17 @@ The project was implemented in **Java** using **JavaFX** and follows the **Model
 * Three gameplay waves
 * Cluster bombs
 * Radioactive bombs
-* Freeze mode
 * Pause menu
-* Save and resume game
 * Accuracy calculation
 * Kill counter
 * Difficulty levels
 * Multiple background musics
 * Cheat codes for testing
+
+<img src="game_screenshots/gameplay1.png" width="40%">
+<img src="game_screenshots/gameplay2.png" width="40%">
+<img src="game_screenshots/gameplay3.png" width="40%">
+
 
 ### Visual Effects
 
@@ -65,10 +70,11 @@ The project was implemented in **Java** using **JavaFX** and follows the **Model
 * Building and bunker explosions
 * Missile explosions
 * Plane destruction animations
-* Freeze animation
 * Bonus animations
 * Sound effects
 * Background music
+
+<img src="game_screenshots/gameplay4.png" width="40%">
 
 ### Scoreboard
 
@@ -78,25 +84,49 @@ The project was implemented in **Java** using **JavaFX** and follows the **Model
 * Ranking by difficulty
 * Ranking by accuracy
 
+<img src="game_screenshots/scoreboard.png" width="35%">
+
 ---
 
-## Project Structure
+## 📂 Project Structure
+
+The project follows the **Model–View–Controller (MVC)** architectural pattern and the standard **Maven** directory layout.
 
 ```text
-src
-└── main
-    ├── java
-    │   ├── controller
-    │   ├── model
-    │   └── view
-    │       └── animations
-    └── resources
-        ├── FXML
-        ├── Images
-        └── Media
+.
+├── src
+│   └── main
+│       ├── java
+│       │   ├── controller
+│       │   ├── model
+│       │   └── view
+│       │       └── animations
+│       └── resources
+│           ├── FXML
+│           ├── Images
+│           └── Media
+├── game_screenshots
+├── .gitignore
+├── description.pdf
+├── LICENSE
+├── pom.xml
+└── README.md
 ```
 
-### MVC Architecture
+| Path | Description |
+|------|-------------|
+| `src/main/java` | Java source code organized using the **MVC** design pattern (`model`, `view`, and `controller`). |
+| `src/main/resources` | JavaFX resources including FXML layouts, images, sprites, animations, sound effects, and background music. |
+| `game_screenshots` | Screenshots of the game used throughout this README. |
+| `pom.xml` | Maven configuration, project dependencies, and build settings. |
+| `.gitignore` | Specifies files and directories ignored by Git. |
+| `description.pdf` | Original assignment specification for the project (in Persian). |
+| `LICENSE` | MIT license for this repository. |
+| `README.md` | Project overview, features, screenshots, build instructions, and documentation. |
+
+---
+
+## MVC Architecture
 
 The project follows the **Model–View–Controller (MVC)** design pattern.
 
@@ -119,7 +149,6 @@ Examples:
 
 The model is responsible for storing and updating the game state independently from the user interface.
 
----
 
 ### View
 
@@ -136,7 +165,6 @@ It includes:
 * Images
 * Audio resources
 
----
 
 ### Controller
 
@@ -154,7 +182,7 @@ Controllers handle:
 
 ---
 
-## Technologies
+## 🛠️ Technologies
 
 * Java
 * JavaFX
@@ -164,22 +192,7 @@ Controllers handle:
 
 ---
 
-## Resources
-
-The project uses JavaFX resources stored under `src/main/resources`.
-
-These include:
-
-* UI layouts (FXML)
-* Game sprites
-* Explosion frames
-* Avatar images
-* Sound effects
-* Background music
-
----
-
-## Build
+## 🚀 Build & Run
 
 Requirements:
 
@@ -206,15 +219,7 @@ mvn javafx:run
 
 ---
 
-## Course Information
-
-This project was developed as the **second programming assignment** for the **Advanced Programming (AP)** course at **Sharif University of Technology (SUT)**.
-
-The assignment required students to implement the game using the **MVC architecture**, JavaFX, persistent storage, animations, menus, and object-oriented programming principles.
-
----
-
-## Learning Objectives
+## 📚 Learning Objectives
 
 This project provided hands-on experience with:
 
@@ -231,23 +236,7 @@ This project provided hands-on experience with:
 
 ---
 
-## Repository Structure
-
-```
-.
-├── src/
-├── pom.xml
-├── .gitignore
-└── description.pdf
-```
-
-* `src` contains the complete source code and resources.
-* `pom.xml` manages project dependencies and build configuration.
-* `description.pdf` contains the original assignment specification (in Persian).
-
----
-
-## Future Improvements
+## 🔮 Future Improvements
 
 Potential future enhancements include:
 
@@ -261,16 +250,6 @@ Potential future enhancements include:
 
 ---
 
-## License
+## 👨‍💻 Author
 
-This repository is published for educational and portfolio purposes.
-
-All game assets belong to their respective owners unless otherwise stated.
-
-The original assignment specification was provided by the instructors of the Advanced Programming course at Sharif University of Technology.
-
----
-
-## Author
-
-Developed by **Amir Mohammad Sharifi** as part of the Advanced Programming course at Sharif University of Technology.
+Developed by [**Amir Mohammad Sharbati**](https://github.com/AmirMohammad-Sharbati) as part of the Advanced Programming course at Sharif University of Technology.
