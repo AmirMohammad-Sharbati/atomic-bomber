@@ -14,3 +14,7 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Generated json files
+scores.json
+users.json
